@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Quản lý dữ liệu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Quản lý dữ liệu</h2>
+
+    <input type="text" id="searchBox" placeholder="Nhập từ khóa...">
+    <button onclick="searchData()">Tìm</button>
+    <button onclick="loadData()">Hiển thị tất cả</button>
+
+    <h3>Thêm dữ liệu mới</h3>
+    <div class="flex">
+        <form id="dataForm">
+            <input type="text" id="diskName" placeholder="Tên ổ cứng" required>
+            <input type="text" id="storageName" placeholder="Lưu trữ (tên người)" required>
+            <input type="datetime-local" id="dateTime" required>
+            <button type="submit">Thêm</button>
+        </form>
+        <button id="sortBtn">Sắp xếp: Gần → Xa ↓</button>
+    </div>
+    <table id="dataTable">
+        <thead>
+            <tr>
+                <th>Ổ cứng</th>
+                <th>Lưu trữ</th>
+                <th>Ngày giờ</th>
+                <th>Hành động</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

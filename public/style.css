@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+input[type="text"], input[type="datetime-local"] {
+  padding: 8px;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 6px 12px;
+  margin: 5px;
+  cursor: pointer;
+}
+.flex{
+  display: flex;
+}
+.pinned-row {
+  border: 2px solid #3498db;
+  background-color: #1e1e1e;
+}
+
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+  margin-right: 6px;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+}
+
+.pin-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pin-btn:hover {
+  background-color: #2980b9;
+}
+
+#sortBtn {
+  background-color: #2196F3; /* xanh dương */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#sortBtn:hover {
+  background-color: #1976D2; /* xanh đậm hơn khi hover */
+  transform: scale(1.05);
+}
+
+#sortBtn:active {
+  background-color: #0D47A1; /* màu khi bấm */
+  transform: scale(0.95);
+}
+
+#sortBtn:hover {
+  background-color: #45a049; /* xanh đậm hơn khi hover */
+  transform: scale(1.05); /* hơi phóng to */
+}
+
+#sortBtn:active {
+  background-color: #3e8e41; /* màu khi bấm */
+  transform: scale(0.95); /* thu nhỏ nhẹ */
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2;
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+}
+.expired-3m {
+  background-color: #444444; /* xám đậm */
+  color: #ffeb99; /* chữ vàng nhạt */
+}
+
+.expired-6m {
+  background-color: #333333; /* xám tối */
+  color: #ffcc66; /* chữ cam nhạt */
+}
+
+.expired-1y {
+  background-color: #222222; /* nền tối hơn */
+  color: #ff4444; /* chữ đỏ nổi bật */
+}

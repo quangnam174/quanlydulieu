@@ -1,0 +1,5 @@
+winget install OpenJS.NodeJS.LTS -e --id OpenJS.NodeJS.LTS
+npm init -y
+REM Cài đặt Express
+npm install express
+
